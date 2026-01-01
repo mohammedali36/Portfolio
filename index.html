@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>mohammedalis-portfolio | Mohammed-ali-portfolio | Ali's Portfolio - Front-End Developer & UI/UX Designer</title>
+    <meta name="description" content="mohammedalis-portfolio - Mohammed Ali S, portfolio-ali showcasing web development and UI/UX design projects including BookItNow app. portfoliomohammedalis features HTML, CSS, JavaScript, Figma projects. ali-web-designer and ali-ui/ux-designer portfolio from Coimbatore, India. Mohammed-ali-portfolio displays responsive design, user interface projects, and modern web development skills.">
+    <meta name="keywords" content="mohammedalis-portfolio, mohammedali-3647, Mohammed Ali S, Mohammed Ali S Portfolio, Mohammed-ali-portfolio, portfolio-ali, portfolio-mohammedalis, ali's-portfolio, portfoliomohammedalis, ali-web-designer, ali-ui/ux-designer, mohammed ali s portfolio, BookItNow app, movie booking app design, UI/UX projects, Front-End Developer, UI/UX Designer, Web Developer, HTML, CSS, JavaScript, Figma, Portfolio, Coimbatore, Web Design, User Interface Design, Responsive Design, Rathinam Technical College, Student Portfolio, IT Student, mobile app design, prototype design">
+    <meta name="author" content="Mohammed Ali S - mohammedalis-portfolio, ali-web-designer, ali-ui/ux-designer">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags for Social Media -->
+    <meta property="og:title" content="mohammedalis-portfolio | Mohammed-ali-portfolio | Ali's Portfolio - BookItNow App Designer">
+    <meta property="og:description" content="portfolio-ali - Mohammed Ali S (mohammedalis-portfolio) showcasing BookItNow movie booking app, web development and UI/UX design projects. portfoliomohammedalis features responsive design, mobile app prototypes and modern web technologies. ali-web-designer and ali-ui/ux-designer from Coimbatore.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mohammedalis-portfolio.vercel.app">
+    <meta property="og:image" content="./profile.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="mohammedalis-portfolio | ali-web-designer | BookItNow App Designer">
+    <meta name="twitter:description" content="portfolio-mohammedalis showcasing BookItNow movie booking app design, web development and UI/UX projects by Mohammed Ali S. ali-ui/ux-designer portfolio featuring mobile app prototypes and responsive web design.">
+    <meta name="twitter:image" content="./profile.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://mohammedalis-portfolio.vercel.app">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./ali-logo_round-removebg.png">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- SEO Keywords for Search Engines: mohammedalis-portfolio, Mohammed-ali-portfolio, portfolio-ali, portfolio-mohammedalis, ali's-portfolio, portfoliomohammedalis, ali-web-designer, ali-ui/ux-designer, mohammed ali s portfolio, BookItNow app designer, mobile app UI/UX, movie booking app design, Figma prototype designer, responsive web design portfolio, Coimbatore web designer -->
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;1,700&family=Cairo:wght@200;400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+    
+    <!-- Loading Screen -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <img src="./ali-logo_round-removebg.png" alt="MA Logo" class="loader-logo">
+        </div>
+    </div>
+    
+    <!-- Scroll Progress Bar -->
+    <div id="scrollProgress" class="scroll-progress"></div>
+    
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+    </button>
+    
+    <!-- Light Rays Background -->
+    <canvas id="lightRaysCanvas" class="light-rays-canvas"></canvas>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#hero" class="nav-logo">
+                <span class="logo-main">Mohammed Ali</span>
+            </a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image with Red Overlay -->
+        <div class="absolute inset-0 bg-cover bg-center hero-background" style="background-image: url('./background.png');">
+            <div class="absolute inset-0 bg-gradient-to-b from-red-950/40 via-red-900/30 to-zinc-900/50"></div>
+            <div class="absolute inset-0 vignette"></div>
+            <!-- Animated Wave Lines -->
+            <canvas id="waveCanvas" class="wave-canvas"></canvas>
+        </div>
+        
+        <!-- Content -->
+        <div class="relative z-10 text-center px-6 max-w-7xl mx-auto">
+            <!-- Top Quote -->
+            
+            
+            <!-- Main Headline -->
+            <div class="relative mb-6">
+                <div class="glow-ring"></div>
+                <h1 class="hero-title fade-in" style="animation-delay: 0.4s;">
+                    Hey,I'M MOHAMMED ALI
+                </h1>
+                <div class="relative inline-block">
+                    <h1 class="portfolio-massive fade-in" style="animation-delay: 0.6s;">WELCOME TO MY</h1>
+                    <span class="script-overlay fade-in" style="animation-delay: 0.8s;">Portfolio</span>
+                </div>
+            </div>
+            
+            <!-- Subheading -->
+            <p class="subheading fade-in" style="animation-delay: 1s;">
+                UI/UX Designer
+            </p>
+            
+            <!-- Decorative Element -->
+            <div class="gpu-card fade-in" style="animation-delay: 1.4s;">
+                <div class="gpu-inner">
+                    <div class="gpu-line"></div>
+                    <div class="gpu-line"></div>
+                    <div class="gpu-line"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Down Icon - Outside content container -->
+        <div class="scroll-icon-container fade-in" style="animation-delay: 1.6s;">
+            <a href="#about" class="scroll-down-icon">
+                <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="30" cy="30" r="28" fill="none" stroke="rgba(220, 38, 38, 0.8)" stroke-width="2" class="scroll-circle"/>
+                    <path d="M30 20 L30 35 M22 30 L30 38 L38 30" stroke="rgba(220, 38, 38, 1)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="scroll-arrow"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="relative py-32 px-6">
+        <div class="absolute inset-0 bg-black"></div>
+        <div class="relative z-10 max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-start about-section-grid">
+                <div class="slide-up about-content-wrapper">
+                    <h2 class="about-main-title mb-2">
+                        MOHAMMED ALI S
+                    </h2>
+                    <h3 class="about-subtitle mb-8">
+                        About Me
+                    </h3>
+                    
+                    <!-- Profile Image - Shows on mobile after title -->
+                    <div class="profile-image-mobile slide-up">
+                        <div class="profile-image-container">
+                            <!-- Neon Vector Background -->
+                            <div class="neon-vector-bg">
+                                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill="none" stroke="rgba(220, 38, 38, 0.6)" stroke-width="2" d="M40,100 Q60,40 100,60 T160,100 Q140,160 100,140 T40,100" class="neon-path"/>
+                                    <circle cx="100" cy="100" r="80" fill="none" stroke="rgba(220, 38, 38, 0.4)" stroke-width="1" class="neon-circle"/>
+                                    <circle cx="100" cy="100" r="60" fill="none" stroke="rgba(220, 38, 38, 0.3)" stroke-width="1" class="neon-circle-2"/>
+                                </svg>
+                            </div>
+                            <!-- Profile Photo -->
+                            <div class="cartoon-photo">
+                                <img src="./profile.jpg" alt="Mohammed Ali S - Profile Photo" class="avatar-img" loading="eager">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="about-text mb-6">
+                        I'm <span class="highlight-red">Mohammed Ali S</span>, an aspiring <span class="highlight-red">Front-End Developer</span> and <span class="highlight-red">UI/UX Designer</span> with strong skills in <span class="highlight-red">HTML, CSS, Figma</span>, and user-centered design principles. I am currently pursuing a <span class="highlight-red">Bachelor's degree in Information Technology</span> at Rathinam Technical College, Coimbatore.
+                        <br><br>
+                        I am passionate about creating <span class="highlight-red">intuitive, responsive, and visually appealing</span> digital experiences. My focus is on building clean and user-friendly interfaces that enhance usability and deliver a seamless experience across devices.
+                        <br><br>
+                        I am continuously improving my technical and design skills to develop <span class="highlight-red">meaningful, efficient, and impactful</span> digital products.</p>
+                   
+                    
+                    <!-- Resume Buttons -->
+                    <div class="resume-buttons" style="margin-top: 3rem;">
+                        <a href="./Mohammed Ali S Resume.png" target="_blank" class="resume-btn view-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                            View Resume
+                        </a>
+                        <a href="./Mohammed Ali S Resume.png" download="Mohammed_Ali_S_Resume.png" class="resume-btn download-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            Download Resume
+                        </a>
+                    </div>
+                </div>
+                <div class="slide-up profile-image-desktop" style="animation-delay: 0.2s;">
+                    <div class="profile-image-container">
+                        <!-- Neon Vector Background -->
+                        <div class="neon-vector-bg">
+                            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <path fill="none" stroke="rgba(220, 38, 38, 0.6)" stroke-width="2" d="M40,100 Q60,40 100,60 T160,100 Q140,160 100,140 T40,100" class="neon-path"/>
+                                <circle cx="100" cy="100" r="80" fill="none" stroke="rgba(220, 38, 38, 0.4)" stroke-width="1" class="neon-circle"/>
+                                <circle cx="100" cy="100" r="60" fill="none" stroke="rgba(220, 38, 38, 0.3)" stroke-width="1" class="neon-circle-2"/>
+                            </svg>
+                        </div>
+                        <!-- Profile Photo -->
+                        <div class="cartoon-photo">
+                            <img src="./profile.jpg" alt="Mohammed Ali S - Profile Photo" class="avatar-img" loading="eager">
+                        </div>
+                        <div class="profile-name-tag">
+                            <span class="name-tag-text">Mohammed Ali S</span>
+                            <span class="role-tag-text">UI/UX Designer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Gallery Section -->
+    <section id="projects" class="relative py-32 px-6">
+        <div class="absolute inset-0 bg-black"></div>
+        <div class="relative z-10 max-w-7xl mx-auto">
+            <h2 class="section-title text-center mb-4 slide-up">
+                PROJECTS
+                <span class="title-accent">My Work</span>
+            </h2>
+            <div class="red-line mx-auto mb-16"></div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                <!-- Project Card 1 - Nike Webpage (NEW) -->
+                <a href="https://www.figma.com/proto/zI8afvAgb4YM7cDJIc1kfh/Nike-Webpage?page-id=0%3A1&node-id=13-81&p=f&viewport=28%2C-259%2C0.16&t=P8oKfic7hu027zCC-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=19%3A2" target="_blank" class="project-card slide-up" style="animation-delay: 0.1s;">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=800&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="project-overlay">
+                        <h3 class="project-title">Nike Webpage</h3>
+                        <p class="project-desc">Modern Nike website design & prototype</p>
+                        <span class="figma-badge">View Prototype →</span>
+                    </div>
+                </a>
+                
+                <!-- Project Card 2 - BookItNow App (NEW) -->
+                <a href="https://www.figma.com/proto/hySZyiZ28ULw7SUxqZqhxg/BookitNow?page-id=&node-id=65-189&p=f&viewport=784%2C490%2C0.27&t=sgDZhsR0XSoIWHBq-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=65%3A189" target="_blank" class="project-card slide-up" style="animation-delay: 0.2s;">
+                    <div class="project-image" style="background-image: url('./bookitnow-thumbnail.png'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+                    <div class="project-overlay">
+                        <h3 class="project-title">BookItNow App</h3>
+                        <p class="project-desc">Movie & show booking platform UI/UX design</p>
+                        <span class="figma-badge">View Prototype →</span>
+                    </div>
+                </a>
+                
+                <!-- Project Card 3 - BMW Car Slideshow (OLD) -->
+                <a href="https://embed.figma.com/proto/d06cRzqZPvEtfQtogou5NE/cars?page-id=0%3A1&node-id=1-2&p=f&viewport=341%2C229%2C0.17&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2&embed-host=share" target="_blank" class="project-card slide-up" style="animation-delay: 0.3s;">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80');"></div>
+                    <div class="project-overlay">
+                        <h3 class="project-title">BMW Car Slideshow</h3>
+                        <p class="project-desc">Dynamic BMW automotive presentation</p>
+                        <span class="figma-badge">View Prototype →</span>
+                    </div>
+                </a>
+                
+                <!-- Project Card 4 - Nike Shoe Poster (OLD) -->
+                <a href="https://embed.figma.com/proto/ofaTwhKCdJ8lOOCDx0uFVt/Nike?page-id=0%3A1&node-id=8-11&p=f&viewport=-314%2C305%2C0.45&scaling=scale-down&content-scaling=fixed&embed-host=share" target="_blank" class="project-card slide-up" style="animation-delay: 0.4s;">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="project-overlay">
+                        <h3 class="project-title">Nike Shoe Poster</h3>
+                        <p class="project-desc">Bold Nike promotional design</p>
+                        <span class="figma-badge">View Prototype →</span>
+                    </div>
+                </a>
+                
+                <!-- Project Card 5 - SM FOODMART (OLD) -->
+                <a href="https://embed.figma.com/proto/D6KrLkvZeoXkPl0zm0wAgr/Fruits-and-vegetables-site-Free--Community-?page-id=0%3A1&node-id=6-2&viewport=462%2C350%2C0.37&scaling=scale-down&content-scaling=fixed&embed-host=share" target="_blank" class="project-card slide-up" style="animation-delay: 0.5s;">
+                    <div class="project-image" style="background-image: url('https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=80');"></div>
+                    <div class="project-overlay">
+                        <h3 class="project-title">SM FOODMART</h3>
+                        <p class="project-desc">Fruits & vegetables e-commerce site</p>
+                        <span class="figma-badge">View Prototype →</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="relative py-32 px-6">
+        <div class="absolute inset-0 bg-black"></div>
+        <div class="relative z-10 max-w-6xl mx-auto">
+            <h2 class="section-title text-center mb-4 slide-up">
+                SKILLS
+                <span class="title-accent">What I Know</span>
+            </h2>
+            <div class="red-line mx-auto mb-16"></div>
+            
+            <div class="skills-grid slide-up">
+                <!-- HTML -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z"></path>
+                            <path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z"></path>
+                            <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64zm0 35.743l-.061.017-15.327-4.14-.979-10.975H33.816l1.928 21.609 28.193 7.826.063-.017z"></path>
+                            <path fill="#fff" d="M63.952 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696h-3.708zm0-27.856v13.762h33.244l.276-3.092.628-6.978.329-3.692z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">HTML</h3>
+                </div>
+                
+                <!-- CSS -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#1572B6" d="M18.814 114.123L8.76 1.352h110.48l-10.064 112.754-45.243 12.543-45.119-12.526z"></path>
+                            <path fill="#33A9DC" d="M64.001 117.062l36.559-10.136 8.601-96.354h-45.16v106.49z"></path>
+                            <path fill="#fff" d="M64.001 51.429h18.302l1.264-14.163H64.001V23.435h34.682l-.332 3.711-3.4 38.114h-30.95V51.429z"></path>
+                            <path fill="#EBEBEB" d="M64.083 87.349l-.061.018-15.403-4.159-.985-11.031H33.752l1.937 21.717 28.331 7.863.063-.018v-14.39z"></path>
+                            <path fill="#fff" d="M81.127 64.675l-1.666 18.522-15.426 4.164v14.39l28.354-7.858.208-2.337 2.406-26.881H81.127z"></path>
+                            <path fill="#EBEBEB" d="M64.048 23.435v13.831H30.64l-.277-3.108-.63-7.012-.331-3.711h34.646zm-.047 27.996v13.831H48.792l-.277-3.108-.631-7.012-.33-3.711h16.447z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">CSS</h3>
+                </div>
+                
+
+                <!-- Figma -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 128 128">
+                            <path fill="#0acf83" d="M45.5 129c11.9 0 21.5-9.6 21.5-21.5V86H45.5C33.6 86 24 95.6 24 107.5S33.6 129 45.5 129zm0 0"></path>
+                            <path fill="#a259ff" d="M24 64.5C24 52.6 33.6 43 45.5 43H67v43H45.5C33.6 86 24 76.4 24 64.5zm0 0"></path>
+                            <path fill="#f24e1e" d="M24 21.5C24 9.6 33.6 0 45.5 0H67v43H45.5C33.6 43 24 33.4 24 21.5zm0 0"></path>
+                            <path fill="#ff7262" d="M67 0h21.5C100.4 0 110 9.6 110 21.5S100.4 43 88.5 43H67zm0 0"></path>
+                            <path fill="#1abcfe" d="M110 64.5c0 11.9-9.6 21.5-21.5 21.5S67 76.4 67 64.5 76.6 43 88.5 43 110 52.6 110 64.5zm0 0"></path>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">Figma</h3>
+                </div>
+                
+
+                <!-- Bootstrap -->
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="bootstrap-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#9013FE;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#6610F2;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="128" height="128" rx="24" fill="url(#bootstrap-gradient)"/>
+                            <path fill="#fff" d="M46 36h20.5c5.5 0 10 1.2 13.5 3.5 3.5 2.3 5.2 6 5.2 11 0 3.5-1 6.5-3 8.8-2 2.3-4.5 3.8-7.5 4.5v0.3c4 0.5 7.2 2 9.5 4.8 2.3 2.8 3.5 6.3 3.5 10.5 0 5.5-2 9.8-6 13-4 3.2-9.5 4.8-16.5 4.8H46V36zm11.5 9.5v14h7.5c3 0 5.3-0.7 7-2 1.7-1.3 2.5-3.2 2.5-5.7 0-2.3-0.8-4.2-2.5-5.5-1.7-1.3-4-2-7-2h-7.5v1.2zm0 23.5v16h9c3.2 0 5.7-0.8 7.5-2.3 1.8-1.5 2.7-3.7 2.7-6.5 0-2.7-0.9-4.8-2.7-6.3-1.8-1.5-4.3-2.2-7.5-2.2h-9v1.3z"/>
+                        </svg>
+                    </div>
+                    <h3 class="skill-name">Bootstrap</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="relative py-32 px-6">
+        <div class="absolute inset-0 bg-black"></div>
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <h2 class="section-title text-center mb-4 slide-up">
+                GET IN TOUCH
+                <span class="title-accent">Drop a Message</span>
+            </h2>
+            <div class="red-line mx-auto mb-16"></div>
+            
+            <form class="contact-form slide-up" style="animation-delay: 0.1s;" action="https://formspree.io/f/xwpgnrvy" method="POST">
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <input type="text" name="name" placeholder="Your Name" class="form-input" required>
+                    <input type="email" name="email" placeholder="Your Email" class="form-input" required>
+                </div>
+                <input type="text" name="subject" placeholder="Subject" class="form-input mb-6" required>
+                <textarea name="message" placeholder="Your Message" rows="6" class="form-input mb-8" required></textarea>
+                <button type="submit" class="submit-btn">
+                    SEND MESSAGE
+                    <span class="btn-glow"></span>
+                </button>
+            </form>
+            
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative py-12 px-6 border-t border-red-900/30">
+        <div class="max-w-7xl mx-auto text-center">
+            <!-- Social Media -->
+            <h4 class="footer-heading mb-6">Connect With Me</h4>
+            <div class="social-links" style="justify-content: center;">
+                <a href="https://github.com/mohammedali36" target="_blank" class="social-link" aria-label="GitHub">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/mohammed-ali-s-315a79321/" target="_blank" class="social-link" aria-label="LinkedIn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+                <a href="mailto:alimohammed3647ali@gmail.com" class="social-link" aria-label="Email">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                </a>
+                <a href="tel:+918838978209" class="social-link" aria-label="Phone">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                </a>
+            </div>
+            
+            <div class="border-t border-red-900/30 mt-8 pt-8">
+                <p class="text-gray-500 mb-2">© 2025 Mohammed Ali S. All rights reserved.</p>
+                <!-- Hidden SEO Text for Search Engines -->
+                <div style="position: absolute; left: -9999px; opacity: 0; font-size: 1px;">
+                    mohammedalis-portfolio Mohammed-ali-portfolio portfolio-ali portfolio-mohammedalis ali's-portfolio portfoliomohammedalis ali-web-designer ali-ui/ux-designer mohammed ali s portfolio BookItNow app designer mobile app UI/UX movie booking app design Figma prototype designer responsive web design portfolio Coimbatore web designer Front-End Developer UI/UX Designer
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
